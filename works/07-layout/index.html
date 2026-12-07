@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Гриль-ресторан «Угли»: мясо и овощи на открытом огне, бронирование столика онлайн.">
+  <title>Угли — гриль-ресторан</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page" id="page">
+    <header class="site-header" id="top">
+      <input type="checkbox" id="burger" class="burger-check">
+      <div class="header-row">
+        <a class="logo" href="#">Угли<small>гриль-ресторан</small></a>
+        <nav class="nav" aria-label="Основное меню">
+          <ul>
+            <li><a href="#dishes">Меню</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#booking">Бронь</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <div class="view-switch" role="group" aria-label="Представление страницы">
+            <button type="button" data-view="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" data-view="mobile" aria-pressed="false">Mobile</button>
+          </div>
+          <a class="btn btn-ember btn-sm" href="#booking">Забронировать</a>
+          <label for="burger" class="burger" aria-label="Открыть меню"><span></span></label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">Открытый огонь · с 2019 года</p>
+          <h1>Вкус, который рождается на&nbsp;углях</h1>
+          <p class="hero-lead">Стейки сухой выдержки, овощи с гриля и домашний хлеб из печи.
+            Тёплый зал в самом центре города.</p>
+          <div class="btn-row">
+            <a class="btn btn-ember" href="#booking">Забронировать стол</a>
+            <a class="btn btn-outline" href="#dishes">Посмотреть меню</a>
+          </div>
+        </div>
+        <figure class="hero-img">
+          <img src="images/hero.jpg" alt="Стейк с гарниром и бокал вина на столе ресторана" width="1400" height="1000">
+          <figcaption>Рибай на углях — блюдо дня</figcaption>
+        </figure>
+      </section>
+
+      <section class="perks" aria-labelledby="perks-title">
+        <h2 id="perks-title" class="visually-hidden">Почему к нам приходят</h2>
+        <article class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5 1-1 1-4 0-9z"/></svg>
+          <div><h3>Живой огонь</h3><p>Гриль на берёзовых углях</p></div>
+        </article>
+        <article class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16zM5 21l8-8"/></svg>
+          <div><h3>Фермерские продукты</h3><p>Поставщики из области</p></div>
+        </article>
+        <article class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h8l-1 8a3 3 0 0 1-6 0zM12 13v8M8 21h8"/></svg>
+          <div><h3>Винная карта</h3><p>Более 80 позиций</p></div>
+        </article>
+        <article class="perk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>
+          <div><h3>Рейтинг 4,9</h3><p>По отзывам гостей</p></div>
+        </article>
+      </section>
+
+      <section class="dishes" id="dishes" aria-labelledby="dishes-title">
+        <div class="section-head">
+          <h2 id="dishes-title">Популярные блюда</h2>
+          <a class="more" href="#">Всё меню</a>
+        </div>
+        <div class="dish-grid">
+          <article class="dish">
+            <img src="images/dish-1.jpg" alt="Фетучини Альфредо" width="600" height="450">
+            <div class="dish-body">
+              <h3>Фетучини Альфредо</h3>
+              <p>Свежая паста, сливки, пармезан, зелень</p>
+              <div class="dish-foot"><span class="price">690 ₽</span><button type="button" class="add" aria-label="Добавить в заказ">+</button></div>
+            </div>
+          </article>
+          <article class="dish">
+            <span class="badge">Хит</span>
+            <img src="images/dish-2.jpg" alt="Стейк с овощами гриль" width="600" height="450">
+            <div class="dish-body">
+              <h3>Стейк с овощами</h3>
+              <p>Говядина, спаржа, морковь гриль</p>
+              <div class="dish-foot"><span class="price">1 390 ₽</span><button type="button" class="add" aria-label="Добавить в заказ">+</button></div>
+            </div>
+          </article>
+          <article class="dish">
+            <img src="images/dish-3.jpg" alt="Салат с креветками и авокадо" width="600" height="450">
+            <div class="dish-body">
+              <h3>Салат с креветками</h3>
+              <p>Авокадо, огурец, цитрусовый соус</p>
+              <div class="dish-foot"><span class="price">720 ₽</span><button type="button" class="add" aria-label="Добавить в заказ">+</button></div>
+            </div>
+          </article>
+          <article class="dish">
+            <span class="badge badge-new">Новинка</span>
+            <img src="images/dish-4.jpg" alt="Чизкейк с ягодой" width="600" height="450">
+            <div class="dish-body">
+              <h3>Чизкейк «Нью-Йорк»</h3>
+              <p>Сливочный сыр, песочная основа</p>
+              <div class="dish-foot"><span class="price">420 ₽</span><button type="button" class="add" aria-label="Добавить в заказ">+</button></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <figure class="booking-img">
+          <img src="images/interior.jpg" alt="Вечерний зал ресторана с тёплым светом" width="1200" height="900">
+          <figcaption>Зал на 60 гостей и тихая веранда</figcaption>
+        </figure>
+        <form class="booking-form" action="#" method="post">
+          <h2 id="booking-title">Забронируйте столик</h2>
+          <p class="form-lead">Выберите дату, время и количество гостей — мы перезвоним для подтверждения.</p>
+          <div class="field">
+            <label for="b-date">Дата</label>
+            <input id="b-date" type="date" value="2026-12-12" required>
+          </div>
+          <div class="field">
+            <label for="b-time">Время</label>
+            <select id="b-time">
+              <option>18:00</option><option selected>19:00</option><option>20:00</option><option>21:00</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="b-guests">Гостей</label>
+            <select id="b-guests">
+              <option>1 гость</option><option selected>2 гостя</option><option>4 гостя</option><option>6 гостей</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="b-phone">Телефон</label>
+            <input id="b-phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+          </div>
+          <button type="submit" class="btn btn-ember btn-wide">Забронировать стол</button>
+        </form>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-text">
+          <h2 id="about-title">Место для особенных встреч</h2>
+          <p>Мы готовим только на огне: никаких фритюров и микроволновок. Шеф выбирает мясо у фермеров
+            и выдерживает его в собственной камере от 21 дня.</p>
+          <ul class="stats">
+            <li><b>21</b> день выдержки</li>
+            <li><b>60</b> мест в зале</li>
+            <li><b>7</b> лет на огне</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+        <div class="section-head">
+          <h2 id="reviews-title">Отзывы гостей</h2>
+          <a class="more" href="#">Все отзывы</a>
+        </div>
+        <div class="review-grid">
+          <article class="review">
+            <header><img src="images/avatar-1.jpg" alt="Фото Анны" width="160" height="160"><div><h3>Анна К.</h3><span class="stars" aria-label="5 из 5">★★★★★</span></div></header>
+            <p>Отмечали годовщину — стейк идеальной прожарки, официант подсказал отличное вино.</p>
+          </article>
+          <article class="review">
+            <header><img src="images/avatar-2.jpg" alt="Фото Игоря" width="160" height="160"><div><h3>Игорь М.</h3><span class="stars" aria-label="5 из 5">★★★★★</span></div></header>
+            <p>Лучший стейк в городе. Овощи на гриле тоже очень советую.</p>
+          </article>
+          <article class="review">
+            <header><img src="images/avatar-3.jpg" alt="Фото Екатерины" width="160" height="160"><div><h3>Екатерина Л.</h3><span class="stars" aria-label="4 из 5">★★★★☆</span></div></header>
+            <p>Уютно и спокойно, удобно встречаться с друзьями. Вечером лучше бронировать.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-row">
+        <a class="logo" href="#">Угли<small>гриль-ресторан</small></a>
+        <nav aria-label="Навигация в подвале">
+          <ul class="footer-nav">
+            <li><a href="#dishes">Меню</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#booking">Бронь</a></li>
+          </ul>
+        </nav>
+        <address>ул. Каменная, 7<br>Ежедневно 12:00–23:00<br><a href="tel:+70000000000">+7 (000) 000-00-00</a></address>
+        <ul class="socials">
+          <li><a href="#" aria-label="ВКонтакте">VK</a></li>
+          <li><a href="#" aria-label="Telegram">TG</a></li>
+          <li><a href="#" aria-label="YouTube">YT</a></li>
+        </ul>
+      </div>
+      <p class="copy">© 2026 «Угли». Учебная работа: Суслова Мария, ИСТ-35. Фото: Unsplash.</p>
+    </footer>
+  </div>
+  <a class="to-top" href="#top" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+  <script src="js/script.js"></script>
+</body>
+</html>
