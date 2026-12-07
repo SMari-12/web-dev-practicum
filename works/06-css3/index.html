@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Меню траттории «Соле»: закуски, паста и пицца, десерты и напитки.">
+  <title>Меню — траттория «Соле»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#">
+        <span class="logo-sun" aria-hidden="true"></span>
+        <span>Соле<small>траттория</small></span>
+      </a>
+      <nav aria-label="Основное меню">
+        <ul class="nav">
+          <li><a href="#">Главная</a></li>
+          <li><a href="#menu" class="active">Меню</a></li>
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Доставка</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-gold" href="#">Забронировать стол</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Кухня Апулии в центре города</p>
+          <h1>Соле</h1>
+          <p class="slogan">Паста, которую раскатывают утром</p>
+          <p class="hero-lead">Свежая паста ручной работы, пицца из дровяной печи и десерты по семейным рецептам.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">Смотреть меню</a>
+            <a class="btn btn-line" href="#">Забронировать стол</a>
+          </div>
+          <ul class="perks">
+            <li>Своя паста</li>
+            <li>Дровяная печь</li>
+            <li>Вина Италии</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <p class="eyebrow center">Наше меню</p>
+        <h2 id="menu-title" class="section-title">Что готовим сегодня</h2>
+
+        <!-- вкладки на radio и :checked, без js -->
+        <input class="tab-radio" type="radio" name="cat" id="cat-all" checked>
+        <input class="tab-radio" type="radio" name="cat" id="cat-starters">
+        <input class="tab-radio" type="radio" name="cat" id="cat-main">
+        <input class="tab-radio" type="radio" name="cat" id="cat-dessert">
+        <input class="tab-radio" type="radio" name="cat" id="cat-drinks">
+        <div class="tabs" role="group" aria-label="Категории меню">
+          <label for="cat-all">Все блюда</label>
+          <label for="cat-starters">Закуски</label>
+          <label for="cat-main">Паста и пицца</label>
+          <label for="cat-dessert">Десерты</label>
+          <label for="cat-drinks">Напитки</label>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dish" data-cat="starters">
+            <div class="dish-img"><img src="images/bruschetta.jpg" alt="Брускетта с томатами" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Брускетта с томатами</span><span class="price">420 ₽</span></h3>
+              <p>Хлеб на гриле, томаты, чеснок, базилик, оливковое масло</p>
+              <span class="label label-hit">Популярное</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="starters">
+            <div class="dish-img"><img src="images/caprese.jpg" alt="Салат капрезе" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Капрезе</span><span class="price">490 ₽</span></h3>
+              <p>Томаты, моцарелла, базилик, бальзамический крем</p>
+              <span class="label label-veg">Вегетарианское</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="starters">
+            <div class="dish-img"><img src="images/arancini.jpg" alt="Аранчини с соусом" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Аранчини</span><span class="price">450 ₽</span></h3>
+              <p>Рисовые шарики с моцареллой, соус из запечённого перца</p>
+              <span class="label label-new">Новинка</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="main">
+            <div class="dish-img"><img src="images/carbonara.jpg" alt="Спагетти аматричана" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Аматричана</span><span class="price">650 ₽</span></h3>
+              <p>Спагетти, томаты, гуанчале, пекорино романо</p>
+              <span class="label label-hit">Хит меню</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="main">
+            <div class="dish-img"><img src="images/margherita.jpg" alt="Пицца Маргарита" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Пицца Маргарита</span><span class="price">590 ₽</span></h3>
+              <p>Томаты Сан-Марцано, фиор ди латте, базилик</p>
+              <span class="label label-veg">Вегетарианское</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="main">
+            <div class="dish-img"><img src="images/gnocchi.jpg" alt="Ньокки с соусом песто" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Ньокки песто</span><span class="price">620 ₽</span></h3>
+              <p>Картофельные ньокки, песто из базилика, кедровые орехи</p>
+              <span class="label label-new">Новинка</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="main">
+            <div class="dish-img"><img src="images/risotto.jpg" alt="Паста с креветками" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Паста с креветками</span><span class="price">780 ₽</span></h3>
+              <p>Тальятелле, тигровые креветки, цедра лимона, чили</p>
+              <span class="label label-hit">Шеф рекомендует</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="dessert">
+            <div class="dish-img"><img src="images/tiramisu.jpg" alt="Тирамису" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Тирамису</span><span class="price">390 ₽</span></h3>
+              <p>Савоярди, маскарпоне, эспрессо, какао</p>
+              <span class="label label-hit">Популярное</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="dessert">
+            <div class="dish-img"><img src="images/pannacotta.jpg" alt="Панна-котта с клубникой" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Панна-котта</span><span class="price">350 ₽</span></h3>
+              <p>Сливочный десерт с клубникой и мятой</p>
+              <span class="label label-new">Новинка</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="dessert">
+            <div class="dish-img"><img src="images/cannoli.jpg" alt="Канноли" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Канноли</span><span class="price">320 ₽</span></h3>
+              <p>Хрустящие трубочки с рикоттой и фисташкой</p>
+              <span class="label label-veg">Вегетарианское</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="drinks">
+            <div class="dish-img"><img src="images/espresso.jpg" alt="Чашка эспрессо" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Эспрессо</span><span class="price">180 ₽</span></h3>
+              <p>Зерно из Неаполя, двойная порция по желанию</p>
+              <span class="label label-hit">Классика</span>
+            </div>
+          </article>
+          <article class="dish" data-cat="drinks">
+            <div class="dish-img"><img src="images/limonata.jpg" alt="Лимонад с мятой" width="400" height="400"></div>
+            <div class="dish-body">
+              <h3><span>Лимонад «Амальфи»</span><span class="price">290 ₽</span></h3>
+              <p>Лимоны, мята, газированная вода</p>
+              <span class="label label-new">Новинка</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Цитата">
+      <blockquote>
+        <p>Хорошая еда — это воспоминания, которые длятся дольше</p>
+        <footer>— семья Соле</footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="wrap footer-grid">
+      <a class="logo" href="#"><span class="logo-sun" aria-hidden="true"></span><span>Соле<small>траттория</small></span></a>
+      <nav aria-label="Навигация в подвале">
+        <h2>Навигация</h2>
+        <ul><li><a href="#">Главная</a></li><li><a href="#menu">Меню</a></li><li><a href="#">О нас</a></li></ul>
+      </nav>
+      <div>
+        <h2>Мы в соцсетях</h2>
+        <ul class="socials">
+          <li><a href="#" aria-label="ВКонтакте">VK</a></li>
+          <li><a href="#" aria-label="Telegram">TG</a></li>
+          <li><a href="#" aria-label="YouTube">YT</a></li>
+        </ul>
+      </div>
+      <address>
+        <h2>Контакты</h2>
+        ул. Солнечная, 12<br>
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a><br>
+        Ежедневно 11:00–23:00
+      </address>
+    </div>
+    <p class="copy">© 2026 Траттория «Соле». Учебная работа: Суслова Мария, ИСТ-35. Фото: Unsplash.</p>
+  </footer>
+</body>
+</html>
