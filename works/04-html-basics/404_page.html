@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Страница не найдена — учебный портал</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 16px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #f4efe3;
+      background: #142a26 url("images/404-bg.svg") center / cover no-repeat;
+    }
+    .card {
+      width: min(620px, 100%);
+      padding: 40px 40px 32px;
+      text-align: center;
+      background: rgba(16, 32, 29, .78);
+      border: 1px solid rgba(244, 239, 227, .14);
+      border-radius: 20px;
+      backdrop-filter: blur(4px);
+    }
+    .code {
+      font: 700 clamp(84px, 18vw, 140px)/1 Georgia, "Times New Roman", serif;
+      color: #e2b866;
+      letter-spacing: .04em;
+    }
+    h1 { margin: 10px 0 12px; font-size: 26px; }
+    p { color: #c9d3cd; line-height: 1.6; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin: 28px 0 26px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color .2s, color .2s;
+    }
+    .btn-main { background: #e2b866; color: #142a26; }
+    .btn-main:hover, .btn-main:focus-visible { background: #f0cd82; }
+    .btn-line { border: 1px solid #e2b866; color: #e2b866; }
+    .btn-line:hover, .btn-line:focus-visible { background: rgba(226, 184, 102, .14); }
+    h2 {
+      font-size: 13px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #8fa69d;
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      justify-content: center;
+    }
+    ul a { color: #f4efe3; }
+    ul a:hover { color: #e2b866; }
+    .help { margin-top: 24px; font-size: 14px; }
+    .help a { color: #e2b866; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="code">404</div>
+    <h1>Такой страницы на портале нет</h1>
+    <p>Возможно, ссылка устарела, страницу перенесли в другой раздел или в адресе есть опечатка.
+       Попробуйте начать с главной или перейти в нужный раздел.</p>
+
+    <div class="actions">
+      <a class="btn btn-main" href="index.html">На главную портала</a>
+      <a class="btn btn-line" href="javascript:history.back()">Вернуться назад</a>
+    </div>
+
+    <h2>Разделы для студентов</h2>
+    <ul>
+      <li><a href="#">Расписание занятий</a></li>
+      <li><a href="#">Личный кабинет</a></li>
+      <li><a href="#">Электронная библиотека</a></li>
+      <li><a href="#">Дистанционное обучение</a></li>
+      <li><a href="#">Деканат</a></li>
+    </ul>
+
+    <p class="help">Не нашли нужное? Напишите в службу поддержки портала:
+      <a href="mailto:support@university.example">support@university.example</a></p>
+  </main>
+</body>
+</html>

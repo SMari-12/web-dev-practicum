@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Дорожные знаки</title>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
+  <style>
+    .tooltip {
+      position: relative;
+    }
+
+    .tooltip .ui-tooltip {
+      position: absolute;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      padding: 5px;
+      z-index: 1;
+    }
+
+    body {
+      margin: 0;
+      padding: 28px 32px 40px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f3f5f7;
+      color: #1d2733;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .lead { margin: 0 0 24px; color: #5b6673; }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 15px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #5b6673;
+    }
+    p.signs {
+      margin: 0;
+      padding: 14px 16px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(29, 39, 51, .08);
+    }
+    p.signs img {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      margin: 0 14px 0 0;
+      vertical-align: middle;
+      cursor: help;
+    }
+    .ui-tooltip {
+      font: 14px/1.35 "Segoe UI", Arial, sans-serif;
+      box-shadow: 0 6px 18px rgba(29, 39, 51, .18);
+    }
+  </style>
+</head>
+<body>
+  <h1>Дорожные знаки</h1>
+  <p class="lead">Наведите указатель мыши на знак, чтобы увидеть его название и номер по ПДД.</p>
+
+  <h2>Предупреждающие</h2>
+  <p class="signs">
+    <img src="images/signs/1_1.svg" alt="Знак 1.1" class="tooltip" data-hint="1.1 Железнодорожный переезд со шлагбаумом">
+    <img src="images/signs/1_8.svg" alt="Знак 1.8" class="tooltip" data-hint="1.8 Светофорное регулирование">
+    <img src="images/signs/1_15.svg" alt="Знак 1.15" class="tooltip" data-hint="1.15 Скользкая дорога">
+    <img src="images/signs/1_23.svg" alt="Знак 1.23" class="tooltip" data-hint="1.23 Дети">
+    <img src="images/signs/1_25.svg" alt="Знак 1.25" class="tooltip" data-hint="1.25 Дорожные работы">
+  </p>
+
+  <h2>Знаки приоритета</h2>
+  <p class="signs">
+    <img src="images/signs/2_1.svg" alt="Знак 2.1" class="tooltip" data-hint="2.1 Главная дорога">
+    <img src="images/signs/2_2.svg" alt="Знак 2.2" class="tooltip" data-hint="2.2 Конец главной дороги">
+    <img src="images/signs/2_4.svg" alt="Знак 2.4" class="tooltip" data-hint="2.4 Уступите дорогу">
+    <img src="images/signs/2_6.svg" alt="Знак 2.6" class="tooltip" data-hint="2.6 Преимущество встречного движения">
+    <img src="images/signs/2_7.svg" alt="Знак 2.7" class="tooltip" data-hint="2.7 Преимущество перед встречным движением">
+  </p>
+
+  <h2>Запрещающие</h2>
+  <p class="signs">
+    <img src="images/signs/3_1.svg" alt="Знак 3.1" class="tooltip" data-hint="3.1 Въезд запрещён">
+    <img src="images/signs/3_2.svg" alt="Знак 3.2" class="tooltip" data-hint="3.2 Движение запрещено">
+    <img src="images/signs/3_20.svg" alt="Знак 3.20" class="tooltip" data-hint="3.20 Обгон запрещён">
+    <img src="images/signs/3_27.svg" alt="Знак 3.27" class="tooltip" data-hint="3.27 Остановка запрещена">
+    <img src="images/signs/3_28.svg" alt="Знак 3.28" class="tooltip" data-hint="3.28 Стоянка запрещена">
+  </p>
+
+  <h2>Предписывающие</h2>
+  <p class="signs">
+    <img src="images/signs/4_1_1.gif" alt="Знак 4.1.1" class="tooltip" data-hint="4.1.1 Движение прямо">
+    <img src="images/signs/4_1_2.gif" alt="Знак 4.1.2" class="tooltip" data-hint="4.1.2 Движение направо">
+    <img src="images/signs/4_2_1.gif" alt="Знак 4.2.1" class="tooltip" data-hint="4.2.1 Объезд препятствия справа">
+    <img src="images/signs/4_3.gif" alt="Знак 4.3" class="tooltip" data-hint="4.3 Круговое движение">
+    <img src="images/signs/4_4.gif" alt="Знак 4.4" class="tooltip" data-hint="4.4 Велосипедная дорожка">
+  </p>
+
+  <h2>Знаки сервиса</h2>
+  <p class="signs">
+    <img src="images/signs/7_1.gif" alt="Знак 7.1" class="tooltip" data-hint="7.1 Пункт медицинской помощи">
+    <img src="images/signs/7_3.gif" alt="Знак 7.3" class="tooltip" data-hint="7.3 Автозаправочная станция">
+    <img src="images/signs/7_5.gif" alt="Знак 7.5" class="tooltip" data-hint="7.5 Мойка автомобилей">
+    <img src="images/signs/7_7.gif" alt="Знак 7.7" class="tooltip" data-hint="7.7 Пункт питания">
+    <img src="images/signs/7_9.gif" alt="Знак 7.9" class="tooltip" data-hint="7.9 Гостиница или мотель">
+  </p>
+
+  <script>
+    $(function () {
+      $(document).tooltip({
+        items: "img",
+        content: function () {
+          var $element = $(this);
+          if ($element.is("img")) {
+            return $element.data('hint');
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

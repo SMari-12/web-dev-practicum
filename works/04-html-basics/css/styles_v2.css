@@ -1,0 +1,116 @@
+*,
+*:before,
+*:after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    --ink: #2f2a24;
+    --accent: #c8693f;
+    --accent-dark: #a9532d;
+    --paper: #fffaf3;
+    --task: #f4e9da;
+    --line: #e3d3bd;
+}
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    /* вместо синего фона картинка */
+    background: #d8cbb8 url("../images/todo-bg.jpg") center / cover no-repeat fixed;
+}
+.container {
+    width: 40%;
+    top: 50%;
+    left: 50%;
+    min-width: 450px;
+    min-height: 100px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 26px 0 8px;
+    background: rgba(255, 250, 243, .94);
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(47, 42, 36, .25);
+}
+h1 {
+    padding: 0 20px;
+    font-size: 22px;
+    font-weight: 600;
+}
+#newtask {
+    display: flex;
+    gap: 10px;
+    padding: 18px 20px 6px;
+}
+#newtask input {
+    flex: 1;               /* поле ввода шире, т.к. кнопка теперь иконка */
+    height: 46px;
+    padding: 12px 14px;
+    font: 500 15px "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    border: 2px solid var(--line);
+    border-radius: 10px;
+}
+#newtask input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+#newtask button {
+    flex: 0 0 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: var(--accent);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color .2s, transform .2s;
+}
+#newtask button:hover {
+    background: var(--accent-dark);
+    transform: rotate(90deg);
+}
+#tasks {
+    width: 100%;
+    padding: 16px 20px 18px;
+}
+.task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    margin-bottom: 8px;
+    padding: 5px 8px 5px 14px;
+    background: var(--task);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    cursor: pointer;
+}
+.task span {
+    font-size: 15px;
+}
+.task button {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    color: #9a8b78;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: color .2s, background-color .2s;
+}
+.task button:hover {
+    color: #c0392b;
+    background: rgba(192, 57, 43, .1);
+}
+@media (max-width: 520px) {
+    .container {
+        width: calc(100% - 24px);
+        min-width: 0;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Практическая работа 4: базовые теги HTML">
+  <meta name="author" content="Суслова Мария">
+  <title>ПР4. Базовые теги HTML</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Практическая работа 4. Базовые теги HTML</h1>
+    <p>Суслова Мария, группа ИСТ-35</p>
+  </header>
+
+  <nav>
+    <h2>Страницы работы</h2>
+    <ol>
+      <li><a href="welcome.html">Добро пожаловать</a> (задание 1)</li>
+      <li><a href="signs.html">Дорожные знаки с подсказками</a> (задание 2)</li>
+      <li><a href="404_page.html">Страница 404</a> (задание 3)</li>
+      <li><a href="todo_list.html">Список дел, базовая версия</a> (задание 4)</li>
+      <li><a href="todo_list_v2.html">Список дел, улучшенная версия</a> (задание 4)</li>
+    </ol>
+  </nav>
+
+  <main>
+    <h2>Что сделано</h2>
+    <table>
+      <caption>Задания и использованные теги</caption>
+      <thead>
+        <tr><th>Задание</th><th>Файл</th><th>Теги и приёмы</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. Текстовый контент</td><td>welcome.html</td><td>h1, p, strong, time</td></tr>
+        <tr><td>2. Графика</td><td>signs.html</td><td>img, data-hint, jQuery UI Tooltip</td></tr>
+        <tr><td>3. Страница 404</td><td>404_page.html</td><td>фоновая графика (SVG), ссылки, списки</td></tr>
+        <tr><td>4. Список дел</td><td>todo_list.html, todo_list_v2.html</td><td>form, input, button, JavaScript, SVG-иконки</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Использованные элементы</h2>
+    <ul>
+      <li>структура документа: <code>&lt;!DOCTYPE&gt;</code>, <code>html</code>, <code>head</code>, <code>body</code></li>
+      <li>метаданные: <code>meta charset</code>, <code>viewport</code>, <code>description</code>, <code>author</code></li>
+      <li>заголовки <code>h1</code>–<code>h2</code>, абзацы, списки <code>ul</code> и <code>ol</code></li>
+      <li>ссылки <code>a</code>, изображения <code>img</code>, таблица <code>table</code>, форма <code>form</code></li>
+    </ul>
+
+    <h2>Обратная связь</h2>
+    <form action="#" method="get">
+      <p>
+        <label for="name">Имя</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+      <p>
+        <label for="mail">E-mail</label><br>
+        <input type="email" id="mail" name="mail">
+      </p>
+      <p>
+        <label for="msg">Сообщение</label><br>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+      </p>
+      <button type="submit">Отправить</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2026 Суслова Мария. Знаки взяты из учебного архива signs.zip.</p>
+  </footer>
+</body>
+</html>

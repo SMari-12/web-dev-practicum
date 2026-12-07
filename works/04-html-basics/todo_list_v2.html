@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список дел — улучшенная версия</title>
+    <link rel="stylesheet" href="css/styles_v2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Мои задачи</h1>
+        <div id="newtask">
+            <input type="text" placeholder="Что нужно сделать?" aria-label="Описание задачи">
+            <button id="push" aria-label="Добавить задачу" title="Добавить задачу">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                    <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                </svg>
+            </button>
+        </div>
+        <div id="tasks"></div>
+    </div>
+    <script src="js/todo_v2.js"></script>
+</body>
+</html>

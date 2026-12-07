@@ -1,0 +1,33 @@
+/* стили для index.html */
+* { box-sizing: border-box; }
+
+body {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  font: 16px/1.6 Arial, sans-serif;
+  color: #222;
+  background: #f6f4ef;
+}
+
+header { border-bottom: 3px solid #2f6b5a; margin-bottom: 20px; }
+h1 { font-size: 28px; margin: 0 0 4px; }
+h2 { font-size: 21px; margin: 28px 0 10px; color: #2f6b5a; }
+
+a { color: #1f5a8a; }
+a:hover { color: #b0451f; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; }
+caption { text-align: left; font-weight: bold; padding-bottom: 6px; }
+th, td { border: 1px solid #cfc8bb; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #e8e2d6; }
+
+code { background: #ebe6dc; padding: 1px 4px; border-radius: 3px; }
+
+form { background: #fff; padding: 16px; border: 1px solid #cfc8bb; }
+input, textarea { width: 100%; max-width: 420px; padding: 7px; font: inherit; border: 1px solid #b9b1a3; }
+input:focus, textarea:focus { outline: 2px solid #2f6b5a; }
+button { padding: 8px 18px; font: inherit; color: #fff; background: #2f6b5a; border: 0; cursor: pointer; }
+button:hover { background: #24584a; }
+
+footer { margin-top: 32px; font-size: 14px; color: #666; }
