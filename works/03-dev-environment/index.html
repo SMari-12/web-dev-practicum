@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Первая веб-страница: VS Code, Live Server, Git, ngrok, Postman">
+  <title>Суслова Мария — первая веб-страница</title>
+  <style>
+    :root {
+      --ink: #1f2a24;
+      --paper: #f4f1ea;
+      --accent: #2f6f4f;
+      --muted: #6b7068;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 16px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main {
+      width: min(640px, 100%);
+      border-top: 6px solid var(--accent);
+      background: #fff;
+      padding: 40px 36px;
+      box-shadow: 0 18px 40px rgba(31, 42, 36, .08);
+    }
+    .eyebrow {
+      font: 600 13px/1.4 system-ui, sans-serif;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 { font-size: clamp(34px, 7vw, 52px); line-height: 1.05; margin: 10px 0 18px; }
+    p { font-size: 18px; line-height: 1.6; color: var(--muted); }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 28px;
+      display: grid;
+      gap: 10px;
+      font: 15px/1.5 system-ui, sans-serif;
+    }
+    li { display: flex; gap: 12px; align-items: baseline; }
+    li b { min-width: 120px; color: var(--ink); }
+    footer { margin-top: 32px; font: 13px system-ui, sans-serif; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">Практическая работа № 3</span>
+    <h1>Суслова Мария</h1>
+    <p>Моя первая страница, созданная в Visual Studio Code и открытая через Live Server.</p>
+    <ul>
+      <li><b>Редактор</b> Visual Studio Code</li>
+      <li><b>Сервер</b> Live Server, порт 5500</li>
+      <li><b>Репозиторий</b> Git и GitHub Pages</li>
+      <li><b>Туннель</b> ngrok</li>
+      <li><b>API-клиент</b> Postman</li>
+    </ul>
+    <footer>Группа ИСТ-35 · <time datetime="2026-12-06">6 декабря 2026</time></footer>
+  </main>
+</body>
+</html>
