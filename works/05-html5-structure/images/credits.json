@@ -1,0 +1,62 @@
+[
+  {
+    "file": "hero.jpg",
+    "author": "Pixzolo Photography",
+    "page": "https://unsplash.com/photos/aeESmmFKH0M"
+  },
+  {
+    "file": "step-1.jpg",
+    "author": "Cristian Guillen",
+    "page": "https://unsplash.com/photos/HsEnMY-ZYO8"
+  },
+  {
+    "file": "step-2.jpg",
+    "author": "Nguyen Dang Hoang Nhu",
+    "page": "https://unsplash.com/photos/iFQAH2WUlbE"
+  },
+  {
+    "file": "step-3.jpg",
+    "author": "Debby Hudson",
+    "page": "https://unsplash.com/photos/tV_71satThU"
+  },
+  {
+    "file": "step-5.jpg",
+    "author": "Konstantinas Ladauskas",
+    "page": "https://unsplash.com/photos/OCccmmmZxhU"
+  },
+  {
+    "file": "similar-1.jpg",
+    "author": "Danijela Prijovic",
+    "page": "https://unsplash.com/photos/qits91IZv1o"
+  },
+  {
+    "file": "similar-2.jpg",
+    "author": "Emanuel Ekström",
+    "page": "https://unsplash.com/photos/flEUTTwGlJQ"
+  },
+  {
+    "file": "similar-3.jpg",
+    "author": "Rob Wicks",
+    "page": "https://unsplash.com/photos/qrleIV6KkfI"
+  },
+  {
+    "file": "similar-4.jpg",
+    "author": "Huy van",
+    "page": "https://unsplash.com/photos/tL0CPgvRPy8"
+  },
+  {
+    "file": "avatar-1.jpg",
+    "author": "Jeremy Brady",
+    "page": "https://unsplash.com/photos/A7STtLEFyQ8"
+  },
+  {
+    "file": "avatar-2.jpg",
+    "author": "Christian Buehner",
+    "page": "https://unsplash.com/photos/JQFHdpOKz2k"
+  },
+  {
+    "file": "step-4.jpg",
+    "author": "Andrew Danilov",
+    "page": "https://unsplash.com/photos/mHLw6QkybR8"
+  }
+]
