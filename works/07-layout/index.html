@@ -10,7 +10,7 @@
 <body>
   <div class="page" id="page">
     <header class="site-header" id="top">
-      <input type="checkbox" id="burger" class="burger-check">
+      <input type="checkbox" id="burger" class="burger-check" aria-label="Открыть меню">
       <div class="header-row">
         <a class="logo" href="#">Угли<small>гриль-ресторан</small></a>
         <nav class="nav" aria-label="Основное меню">
@@ -28,7 +28,7 @@
             <button type="button" data-view="mobile" aria-pressed="false">Mobile</button>
           </div>
           <a class="btn btn-ember btn-sm" href="#booking">Забронировать</a>
-          <label for="burger" class="burger" aria-label="Открыть меню"><span></span></label>
+          <label for="burger" class="burger"><span></span></label>
         </div>
       </div>
     </header>
@@ -124,23 +124,23 @@
           <p class="form-lead">Выберите дату, время и количество гостей — мы перезвоним для подтверждения.</p>
           <div class="field">
             <label for="b-date">Дата</label>
-            <input id="b-date" type="date" value="2026-12-12" required>
+            <input id="b-date" name="date" type="date" value="2026-12-12" required>
           </div>
           <div class="field">
             <label for="b-time">Время</label>
-            <select id="b-time">
+            <select id="b-time" name="time">
               <option>18:00</option><option selected>19:00</option><option>20:00</option><option>21:00</option>
             </select>
           </div>
           <div class="field">
             <label for="b-guests">Гостей</label>
-            <select id="b-guests">
+            <select id="b-guests" name="guests">
               <option>1 гость</option><option selected>2 гостя</option><option>4 гостя</option><option>6 гостей</option>
             </select>
           </div>
           <div class="field">
             <label for="b-phone">Телефон</label>
-            <input id="b-phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel">
+            <input id="b-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel">
           </div>
           <button type="submit" class="btn btn-ember btn-wide">Забронировать стол</button>
         </form>
@@ -166,15 +166,15 @@
         </div>
         <div class="review-grid">
           <article class="review">
-            <header><img src="images/avatar-1.jpg" alt="Фото Анны" width="160" height="160"><div><h3>Анна К.</h3><span class="stars" aria-label="5 из 5">★★★★★</span></div></header>
+            <header><img src="images/avatar-1.jpg" alt="Фото Анны" width="160" height="160"><div><h3>Анна К.</h3><span class="stars" role="img" aria-label="5 из 5">★★★★★</span></div></header>
             <p>Отмечали годовщину — стейк идеальной прожарки, официант подсказал отличное вино.</p>
           </article>
           <article class="review">
-            <header><img src="images/avatar-2.jpg" alt="Фото Игоря" width="160" height="160"><div><h3>Игорь М.</h3><span class="stars" aria-label="5 из 5">★★★★★</span></div></header>
+            <header><img src="images/avatar-2.jpg" alt="Фото Игоря" width="160" height="160"><div><h3>Игорь М.</h3><span class="stars" role="img" aria-label="5 из 5">★★★★★</span></div></header>
             <p>Лучший стейк в городе. Овощи на гриле тоже очень советую.</p>
           </article>
           <article class="review">
-            <header><img src="images/avatar-3.jpg" alt="Фото Екатерины" width="160" height="160"><div><h3>Екатерина Л.</h3><span class="stars" aria-label="4 из 5">★★★★☆</span></div></header>
+            <header><img src="images/avatar-3.jpg" alt="Фото Екатерины" width="160" height="160"><div><h3>Екатерина Л.</h3><span class="stars" role="img" aria-label="4 из 5">★★★★☆</span></div></header>
             <p>Уютно и спокойно, удобно встречаться с друзьями. Вечером лучше бронировать.</p>
           </article>
         </div>
