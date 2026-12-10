@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Невский путеводитель — Санкт-Петербург за один день</title>
+  <meta name="description" content="Путеводитель по Санкт-Петербургу: достопримечательности, маршрут на один день, советы и схема центра.">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+<a class="visually-hidden-focusable skip-link" href="#main">Перейти к содержимому</a>
+
+<!-- ========== Навигация ========== -->
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Основное меню">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+          <circle cx="17" cy="17" r="16" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M17 4 L19 13 L17 11 L15 13 Z" fill="currentColor"/>
+          <path d="M6 22 Q11.5 18 17 22 T28 22" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M6 26 Q11.5 22 17 26 T28 26" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Невский путеводитель</span>
+          <span class="brand-sub">Санкт-Петербург</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-lg-auto mb-3 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#places">Места</a></li>
+          <li class="nav-item"><a class="nav-link" href="#route">Маршрут на день</a></li>
+          <li class="nav-item"><a class="nav-link" href="#map">Карта</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tips">Советы</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Путешественнику
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#bridges"><i class="bi bi-moon-stars me-2" aria-hidden="true"></i>График развода мостов</a></li>
+              <li><a class="dropdown-item" href="#seasons"><i class="bi bi-calendar3 me-2" aria-hidden="true"></i>Когда лучше ехать</a></li>
+              <li><a class="dropdown-item" href="#tips"><i class="bi bi-train-front me-2" aria-hidden="true"></i>Как добраться</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#rulesModal"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Правила посещения музеев</a></li>
+            </ul>
+          </li>
+        </ul>
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#planner" aria-controls="planner">
+          <i class="bi bi-journal-plus me-1" aria-hidden="true"></i> План поездки
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ========== Первый экран: carousel ========== -->
+  <section id="top" class="hero" aria-labelledby="heroTitle">
+    <div id="heroCarousel" class="carousel slide carousel-fade hero__carousel" data-bs-ride="carousel" data-bs-interval="7000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Дворцовый мост"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Набережная Мойки"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Большой каскад Петергофа"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/hero-bridge.jpg" class="hero__img" alt="Разведённый Дворцовый мост на фоне Петропавловской крепости в белую ночь">
+          <p class="hero__credit"><i class="bi bi-geo-alt" aria-hidden="true"></i> Дворцовый мост, 01:10 — первая разводка</p>
+        </div>
+        <div class="carousel-item">
+          <img src="images/hero-moika.jpg" class="hero__img" alt="Вечерняя набережная реки Мойки с прогулочными катерами">
+          <p class="hero__credit"><i class="bi bi-geo-alt" aria-hidden="true"></i> Набережная Мойки вечером</p>
+        </div>
+        <div class="carousel-item">
+          <img src="images/hero-peterhof.jpg" class="hero__img" alt="Большой каскад фонтанов в Петергофе с золотыми статуями">
+          <p class="hero__credit"><i class="bi bi-geo-alt" aria-hidden="true"></i> Большой каскад, Петергоф</p>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Предыдущий слайд</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Следующий слайд</span>
+      </button>
+    </div>
+
+    <div class="hero__content">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7 col-xl-6">
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb hero__crumbs mb-3">
+                <li class="breadcrumb-item"><a href="#top">Путеводитель</a></li>
+                <li class="breadcrumb-item"><a href="#top">Россия</a></li>
+                <li class="breadcrumb-item"><a href="#top">Северо-Запад</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Санкт-Петербург</li>
+              </ol>
+            </nav>
+            <h1 id="heroTitle" class="hero__title">Санкт-Петербург</h1>
+            <p class="hero__lead">Город на сорока двух островах, где за один день можно пройти от Эрмитажа до Петропавловской крепости, а ночью смотреть, как поднимаются мосты над Невой.</p>
+            <div class="d-flex flex-wrap gap-2 gap-sm-3 mt-4">
+              <a href="#places" class="btn btn-light btn-lg">Смотреть места</a>
+              <a href="#route" class="btn btn-outline-light btn-lg">Маршрут на день</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Категории ========== -->
+  <section class="categories" aria-label="Категории мест">
+    <div class="container">
+      <div class="categories__panel shadow-sm">
+        <div class="row row-cols-2 row-cols-md-3 row-cols-xl-6 g-0">
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-grid-3x3-gap cat__icon" aria-hidden="true"></i><span class="cat__name">Все места</span><span class="badge rounded-pill cat__count">124</span></a>
+          </div>
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-bank cat__icon" aria-hidden="true"></i><span class="cat__name">Музеи</span><span class="badge rounded-pill cat__count">38</span></a>
+          </div>
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-building cat__icon" aria-hidden="true"></i><span class="cat__name">Архитектура</span><span class="badge rounded-pill cat__count">31</span></a>
+          </div>
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-tree cat__icon" aria-hidden="true"></i><span class="cat__name">Парки и сады</span><span class="badge rounded-pill cat__count">17</span></a>
+          </div>
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-brightness-alt-high cat__icon" aria-hidden="true"></i><span class="cat__name">Храмы</span><span class="badge rounded-pill cat__count">22</span></a>
+          </div>
+          <div class="col">
+            <a class="cat" href="#places"><i class="bi bi-music-note-beamed cat__icon" aria-hidden="true"></i><span class="cat__name">Развлечения</span><span class="badge rounded-pill cat__count">16</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Достопримечательности ========== -->
+  <section id="places" class="section" aria-labelledby="placesTitle">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+        <div>
+          <h2 id="placesTitle" class="section__title">Популярные места</h2>
+          <p class="section__lead mb-0">Восемь мест, ради которых в Петербург едут в первый раз. Оценки собраны по отзывам наших читателей за 2026 год.</p>
+        </div>
+        <ul class="nav nav-pills places-filter" id="placesTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="tab-all" data-bs-toggle="pill" data-bs-target="#pane-all" type="button" role="tab" aria-controls="pane-all" aria-selected="true">Все</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-free" data-bs-toggle="pill" data-bs-target="#pane-free" type="button" role="tab" aria-controls="pane-free" aria-selected="false">Без билета</button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-content">
+        <!-- Все места -->
+        <div class="tab-pane fade show active" id="pane-all" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
+          <div class="row g-3 g-lg-4">
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/hermitage.jpg" class="card-img-top" alt="Зимний дворец, главное здание Эрмитажа, на Дворцовой площади" loading="lazy">
+                  <span class="badge place__badge">Музей</span>
+                  <span class="badge text-bg-warning place__hit">Хит</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Государственный Эрмитаж</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Дворцовая площадь, 2</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,9 <span class="text-body-secondary">· 12 480 отзывов</span></p>
+                  <p class="card-text">Три миллиона экспонатов в пяти зданиях на набережной. За один визит реально обойти Зимний дворец и Новый Эрмитаж.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-hermitage">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/isaac.jpg" class="card-img-top" alt="Золотой купол Исаакиевского собора над деревьями Александровского сада" loading="lazy">
+                  <span class="badge place__badge">Храм</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Исаакиевский собор</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Исаакиевская площадь, 4</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,8 <span class="text-body-secondary">· 9 130 отзывов</span></p>
+                  <p class="card-text">Самый большой собор города. С колоннады на высоте 43 метров виден весь центр от Невы до Мариинского театра.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-isaac">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/fortress.jpg" class="card-img-top" alt="Шпиль Петропавловского собора над Невой на закате" loading="lazy">
+                  <span class="badge place__badge">История</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Петропавловская крепость</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Заячий остров</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,8 <span class="text-body-secondary">· 7 640 отзывов</span></p>
+                  <p class="card-text">С неё в 1703 году начался город. Ровно в полдень с Нарышкина бастиона стреляет пушка, выстрел слышен на Дворцовой.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-fortress">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/savior.jpg" class="card-img-top" alt="Разноцветные купола храма Спаса на Крови" loading="lazy">
+                  <span class="badge place__badge">Храм</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Спас на Крови</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Набережная канала Грибоедова, 2Б</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,9 <span class="text-body-secondary">· 8 210 отзывов</span></p>
+                  <p class="card-text">Внутри почти семь тысяч квадратных метров мозаики. Снаружи храм лучше всего виден с Конюшенной площади.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-savior">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/kazan.jpg" class="card-img-top" alt="Колоннада Казанского собора и фонтан в сквере перед ним" loading="lazy">
+                  <span class="badge place__badge">Храм</span>
+                  <span class="badge text-bg-success place__hit">Бесплатно</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Казанский собор</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Казанская площадь, 2</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,8 <span class="text-body-secondary">· 5 930 отзывов</span></p>
+                  <p class="card-text">Полукруглая колоннада из 96 колонн выходит прямо на Невский проспект. Вход свободный, службы идут каждый день.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-kazan">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/peterhof.jpg" class="card-img-top" alt="Большой Петергофский дворец и аллея фонтанов" loading="lazy">
+                  <span class="badge place__badge">Парк</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Петергоф</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Петергоф, ул. Разводная, 2</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,9 <span class="text-body-secondary">· 10 320 отзывов</span></p>
+                  <p class="card-text">Летняя резиденция с полутора сотнями фонтанов. Из центра быстрее всего доплыть на «Метеоре» от Дворцовой набережной.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-peterhof">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/new-holland.jpg" class="card-img-top" alt="Кирпичная арка Новой Голландии над каналом" loading="lazy">
+                  <span class="badge place__badge">Пространство</span>
+                  <span class="badge text-bg-success place__hit">Бесплатно</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Новая Голландия</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Набережная Адмиралтейского канала, 2</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,7 <span class="text-body-secondary">· 4 370 отзывов</span></p>
+                  <p class="card-text">Бывший остров флотских складов с газоном, кафе и выставками. Летом здесь проводят лекции и кино под открытым небом.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-holland">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+              <article class="card place h-100">
+                <div class="place__media">
+                  <img src="images/mariinsky.jpg" class="card-img-top" alt="Золочёные ярусы и люстра в зрительном зале Мариинского театра" loading="lazy">
+                  <span class="badge place__badge">Театр</span>
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title place__title">Мариинский театр</h3>
+                  <p class="place__where"><i class="bi bi-geo-alt" aria-hidden="true"></i> Театральная площадь, 1</p>
+                  <p class="place__rating"><i class="bi bi-star-fill" aria-hidden="true"></i> 4,9 <span class="text-body-secondary">· 6 050 отзывов</span></p>
+                  <p class="card-text">Опера и балет на исторической сцене 1860 года. Билеты на популярные спектакли расходятся за месяц, берите заранее.</p>
+                  <button type="button" class="btn btn-outline-primary mt-auto" data-bs-toggle="modal" data-bs-target="#m-mariinsky">Подробнее</button>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Без билета: list-group -->
+        <div class="tab-pane fade" id="pane-free" role="tabpanel" aria-labelledby="tab-free" tabindex="0">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <img src="images/summer-garden.jpg" class="img-fluid rounded-4 shadow-sm" alt="Кованая ограда Летнего сада с золочёными украшениями" loading="lazy">
+            </div>
+            <div class="col-lg-7">
+              <p class="section__lead">Половину впечатлений от Петербурга можно получить бесплатно, просто гуляя. Вот места, куда не нужен билет.</p>
+              <div class="list-group list-group-flush free-list">
+                <div class="list-group-item d-flex gap-3 align-items-start">
+                  <i class="bi bi-tree free-list__icon" aria-hidden="true"></i>
+                  <div class="flex-grow-1"><strong>Летний сад</strong><br><span class="text-body-secondary">Старейший сад города, мраморные статуи и ограда Фельтена. Открыт с 10:00 до 22:00.</span></div>
+                  <span class="badge text-bg-light">Парк</span>
+                </div>
+                <div class="list-group-item d-flex gap-3 align-items-start">
+                  <i class="bi bi-brightness-alt-high free-list__icon" aria-hidden="true"></i>
+                  <div class="flex-grow-1"><strong>Казанский собор</strong><br><span class="text-body-secondary">Действующий храм, вход свободный. Внутри хранится Казанская икона Божией Матери.</span></div>
+                  <span class="badge text-bg-light">Храм</span>
+                </div>
+                <div class="list-group-item d-flex gap-3 align-items-start">
+                  <i class="bi bi-water free-list__icon" aria-hidden="true"></i>
+                  <div class="flex-grow-1"><strong>Стрелка Васильевского острова</strong><br><span class="text-body-secondary">Ростральные колонны и лучший вид на Петропавловку и Зимний дворец одновременно.</span></div>
+                  <span class="badge text-bg-light">Набережная</span>
+                </div>
+                <div class="list-group-item d-flex gap-3 align-items-start">
+                  <i class="bi bi-cup-hot free-list__icon" aria-hidden="true"></i>
+                  <div class="flex-grow-1"><strong>Новая Голландия</strong><br><span class="text-body-secondary">Остров с газоном, кафе и бесплатными выставками в павильонах.</span></div>
+                  <span class="badge text-bg-light">Пространство</span>
+                </div>
+                <div class="list-group-item d-flex gap-3 align-items-start">
+                  <i class="bi bi-signpost-split free-list__icon" aria-hidden="true"></i>
+                  <div class="flex-grow-1"><strong>Невский проспект</strong><br><span class="text-body-secondary">4,5 км от Адмиралтейства до Александро-Невской лавры, Дом Зингера и Гостиный двор по пути.</span></div>
+                  <span class="badge text-bg-light">Улица</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="mt-4 d-flex justify-content-center" aria-label="Страницы мест">
+        <ul class="pagination mb-0">
+          <li class="page-item disabled"><span class="page-link"><i class="bi bi-chevron-left" aria-hidden="true"></i><span class="visually-hidden">Назад</span></span></li>
+          <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+          <li class="page-item"><a class="page-link" href="#places">2</a></li>
+          <li class="page-item"><a class="page-link" href="#places">3</a></li>
+          <li class="page-item"><a class="page-link" href="#places"><i class="bi bi-chevron-right" aria-hidden="true"></i><span class="visually-hidden">Вперёд</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ========== Маршрут + боковая колонка ========== -->
+  <section id="route" class="section section--tint" aria-labelledby="routeTitle">
+    <div class="container">
+      <div class="row g-4 g-xl-5">
+        <div class="col-lg-8">
+          <h2 id="routeTitle" class="section__title">Маршрут на один день</h2>
+          <p class="section__lead">Пешком от Дворцовой площади до Петропавловской крепости. Около 9 километров, большая часть пути вдоль воды.</p>
+
+          <div class="route-summary d-flex flex-wrap gap-3 gap-md-4 mb-4">
+            <span><i class="bi bi-clock" aria-hidden="true"></i> 10:00–21:00</span>
+            <span><i class="bi bi-person-walking" aria-hidden="true"></i> 9,2 км пешком</span>
+            <span><i class="bi bi-geo-alt" aria-hidden="true"></i> 6 остановок</span>
+            <span><i class="bi bi-wallet2" aria-hidden="true"></i> от 1 600 ₽ на билеты</span>
+          </div>
+
+          <div class="mb-4">
+            <div class="d-flex justify-content-between small text-body-secondary mb-1">
+              <span>Утро</span><span>День</span><span>Вечер</span>
+            </div>
+            <div class="progress route-progress" role="progressbar" aria-label="Распределение времени по маршруту" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+              <div class="progress-bar route-progress__museum" style="width: 36%">Музеи</div>
+              <div class="progress-bar route-progress__walk" style="width: 28%">Прогулка</div>
+              <div class="progress-bar route-progress__food" style="width: 10%">Обед</div>
+              <div class="progress-bar route-progress__view" style="width: 26%">Виды</div>
+            </div>
+          </div>
+
+          <ol class="list-group route" aria-label="Остановки маршрута">
+            <li class="list-group-item route__stop">
+              <span class="route__time">10:00</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Дворцовая площадь и Эрмитаж</h3>
+                <p class="route__text">Начните у Александровской колонны, вход в музей через Большой двор Зимнего дворца. Хватит трёх часов на парадные залы и итальянцев.</p>
+                <span class="badge rounded-pill route__badge">3 ч</span> <span class="badge rounded-pill text-bg-light">Билет нужен</span>
+              </div>
+            </li>
+            <li class="list-group-item route__walk"><i class="bi bi-person-walking" aria-hidden="true"></i> 12 минут по Мойке</li>
+            <li class="list-group-item route__stop">
+              <span class="route__time">13:15</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Спас на Крови</h3>
+                <p class="route__text">Сорок минут на мозаики внутри. Отсюда хорошо видно Михайловский сад и канал Грибоедова.</p>
+                <span class="badge rounded-pill route__badge">40 мин</span> <span class="badge rounded-pill text-bg-light">Билет нужен</span>
+              </div>
+            </li>
+            <li class="list-group-item route__walk"><i class="bi bi-cup-hot" aria-hidden="true"></i> обед на Малой Конюшенной</li>
+            <li class="list-group-item route__stop">
+              <span class="route__time">15:00</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Невский проспект и Казанский собор</h3>
+                <p class="route__text">Дом Зингера с книжным магазином, напротив колоннада Казанского собора. Вход в собор свободный.</p>
+                <span class="badge rounded-pill route__badge">1 ч</span> <span class="badge rounded-pill text-bg-success">Бесплатно</span>
+              </div>
+            </li>
+            <li class="list-group-item route__walk"><i class="bi bi-person-walking" aria-hidden="true"></i> 15 минут по Большой Морской</li>
+            <li class="list-group-item route__stop">
+              <span class="route__time">16:30</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Колоннада Исаакиевского собора</h3>
+                <p class="route__text">262 ступени наверх и круговой обзор центра. В ясную погоду видно Финский залив.</p>
+                <span class="badge rounded-pill route__badge">1 ч</span> <span class="badge rounded-pill text-bg-light">Билет нужен</span>
+              </div>
+            </li>
+            <li class="list-group-item route__walk"><i class="bi bi-person-walking" aria-hidden="true"></i> 25 минут через Дворцовый мост</li>
+            <li class="list-group-item route__stop">
+              <span class="route__time">18:30</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Стрелка Васильевского острова</h3>
+                <p class="route__text">Ростральные колонны и вид на обе стороны Невы. Отличное место для закатных фотографий.</p>
+                <span class="badge rounded-pill route__badge">30 мин</span> <span class="badge rounded-pill text-bg-success">Бесплатно</span>
+              </div>
+            </li>
+            <li class="list-group-item route__walk"><i class="bi bi-person-walking" aria-hidden="true"></i> 20 минут через Биржевой мост</li>
+            <li class="list-group-item route__stop route__stop--last">
+              <span class="route__time">19:30</span>
+              <span class="route__dot" aria-hidden="true"></span>
+              <div class="route__body">
+                <h3 class="route__name">Петропавловская крепость</h3>
+                <p class="route__text">Прогулка по стене Невской панорамы и пляж у Иоанновского равелина. Финал дня можно встретить на набережной у разводки мостов.</p>
+                <span class="badge rounded-pill route__badge">1,5 ч</span> <span class="badge rounded-pill text-bg-light">Стена платная</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Боковая колонка -->
+        <aside class="col-lg-4" aria-label="Полезное перед поездкой">
+          <div class="sidebar vstack gap-4">
+
+            <div class="card side-card" id="seasons">
+              <div class="card-body">
+                <h2 class="side-card__title">Когда ехать</h2>
+                <ul class="nav nav-tabs side-tabs" role="tablist">
+                  <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#s-summer" type="button" role="tab" aria-controls="s-summer" aria-selected="true">Лето</button></li>
+                  <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s-autumn" type="button" role="tab" aria-controls="s-autumn" aria-selected="false">Осень</button></li>
+                  <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s-winter" type="button" role="tab" aria-controls="s-winter" aria-selected="false">Зима</button></li>
+                  <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#s-spring" type="button" role="tab" aria-controls="s-spring" aria-selected="false">Весна</button></li>
+                </ul>
+                <div class="tab-content pt-3">
+                  <div class="tab-pane fade show active" id="s-summer" role="tabpanel" tabindex="0">
+                    <img src="images/neva-spit.jpg" class="img-fluid rounded-3 mb-3" alt="Летняя Нева и Стрелка Васильевского острова">
+                    <p class="mb-2">Белые ночи с конца мая до середины июля: в полночь светло, как вечером. Работают фонтаны Петергофа, ходят катера.</p>
+                    <span class="badge text-bg-warning">Пик сезона</span> <span class="badge text-bg-light">+18…+24 °C</span>
+                  </div>
+                  <div class="tab-pane fade" id="s-autumn" role="tabpanel" tabindex="0">
+                    <img src="images/summer-garden.jpg" class="img-fluid rounded-3 mb-3" alt="Летний сад в начале осени" loading="lazy">
+                    <p class="mb-2">Сентябрь тёплый и спокойный, очередей меньше. С октября дожди, зато в музеях свободно.</p>
+                    <span class="badge text-bg-light">+5…+15 °C</span>
+                  </div>
+                  <div class="tab-pane fade" id="s-winter" role="tabpanel" tabindex="0">
+                    <img src="images/winter-canal.jpg" class="img-fluid rounded-3 mb-3" alt="Заснеженный канал в Петербурге на закате" loading="lazy">
+                    <p class="mb-2">Короткий день и снег на набережных. Хорошее время для театров и музеев, гостиницы дешевле.</p>
+                    <span class="badge text-bg-light">−8…0 °C</span>
+                  </div>
+                  <div class="tab-pane fade" id="s-spring" role="tabpanel" tabindex="0">
+                    <img src="images/griboedov.jpg" class="img-fluid rounded-3 mb-3" alt="Канал Грибоедова весенним вечером" loading="lazy">
+                    <p class="mb-2">В апреле Нева сбрасывает лёд, в мае открывается навигация и разводка мостов.</p>
+                    <span class="badge text-bg-light">+3…+15 °C</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card side-card weather">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h2 class="side-card__title mb-1">Погода сегодня</h2>
+                    <p class="text-body-secondary small mb-0">Санкт-Петербург, центр</p>
+                  </div>
+                  <i class="bi bi-cloud-sun weather__icon" aria-hidden="true"></i>
+                </div>
+                <p class="weather__temp mb-1">+6 °C</p>
+                <p class="mb-3">Облачно, без осадков. Ощущается как +3 °C.</p>
+                <ul class="list-unstyled d-flex justify-content-between small text-body-secondary mb-0 weather__meta">
+                  <li><i class="bi bi-droplet" aria-hidden="true"></i> 81 %</li>
+                  <li><i class="bi bi-wind" aria-hidden="true"></i> 5 м/с</li>
+                  <li><i class="bi bi-sunset" aria-hidden="true"></i> 15:54</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="alert alert-info d-flex gap-2 mb-0" role="note">
+              <i class="bi bi-lightbulb" aria-hidden="true"></i>
+              <div>У многих музеев есть дни бесплатного посещения, например в Эрмитаже для граждан России это третий четверг месяца. Расписание уточняйте на сайтах музеев.</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Карта ========== -->
+  <section id="map" class="section" aria-labelledby="mapTitle">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-4">
+          <h2 id="mapTitle" class="section__title">Схема центра</h2>
+          <p class="section__lead">Все восемь мест из подборки на одной схеме. Наведите на метку, чтобы увидеть название, или нажмите, чтобы открыть описание.</p>
+          <div class="list-group map-legend">
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-hermitage"><span class="map-num">1</span> Эрмитаж</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-isaac"><span class="map-num">2</span> Исаакиевский собор</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-fortress"><span class="map-num">3</span> Петропавловская крепость</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-savior"><span class="map-num">4</span> Спас на Крови</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-kazan"><span class="map-num">5</span> Казанский собор</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-holland"><span class="map-num">6</span> Новая Голландия</button>
+            <button type="button" class="list-group-item list-group-item-action" data-bs-toggle="modal" data-bs-target="#m-mariinsky"><span class="map-num">7</span> Мариинский театр</button>
+          </div>
+          <p class="small text-body-secondary mt-3 mb-0">Петергоф в 30 км к западу, на схему не помещается.</p>
+        </div>
+        <div class="col-lg-8">
+          <div class="card map-card shadow-sm">
+            <svg class="city-map" viewBox="0 0 800 520" role="img" aria-labelledby="mapSvgTitle">
+              <title id="mapSvgTitle">Схема центра Санкт-Петербурга с Невой и метками достопримечательностей</title>
+              <!-- суша -->
+              <rect width="800" height="520" class="map-land"/>
+              <!-- Нева -->
+              <path class="map-water" d="M0 170 C120 150 210 175 300 160 C380 146 430 120 520 128 C600 135 650 170 800 150 L800 235 C660 250 600 215 520 210 C440 205 390 240 300 245 C210 250 120 232 0 250 Z"/>
+              <!-- Малая Нева -->
+              <path class="map-water" d="M0 70 C90 80 170 110 250 150 L262 168 C180 140 90 112 0 110 Z"/>
+              <!-- Мойка и каналы -->
+              <path class="map-canal" d="M300 250 C330 300 380 320 450 318 C520 316 560 300 620 270"/>
+              <path class="map-canal" d="M470 240 C480 300 470 360 430 420 C400 460 360 480 300 500"/>
+              <path class="map-canal" d="M200 300 C260 330 300 360 330 440"/>
+              <!-- Невский проспект -->
+              <path class="map-street" d="M392 262 L800 420"/>
+              <text x="640" y="372" class="map-label" transform="rotate(21 640 372)">Невский пр.</text>
+              <text x="120" y="210" class="map-label map-label--water">Нева</text>
+              <text x="40" y="96" class="map-label map-label--water">Малая Нева</text>
+              <text x="70" y="40" class="map-label">Васильевский остров</text>
+              <text x="560" y="60" class="map-label">Петроградская сторона</text>
+              <!-- Мосты -->
+              <path class="map-bridge" d="M378 160 L392 252"/>
+              <path class="map-bridge" d="M560 128 L575 214"/>
+              <path class="map-bridge" d="M250 156 L268 112"/>
+              <!-- Метки -->
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-hermitage" aria-label="Эрмитаж">
+                <circle cx="420" cy="268" r="15"/><text x="420" y="273">1</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-isaac" aria-label="Исаакиевский собор">
+                <circle cx="330" cy="318" r="15"/><text x="330" y="323">2</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-fortress" aria-label="Петропавловская крепость">
+                <circle cx="440" cy="110" r="15"/><text x="440" y="115">3</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-savior" aria-label="Спас на Крови">
+                <circle cx="500" cy="296" r="15"/><text x="500" y="301">4</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-kazan" aria-label="Казанский собор">
+                <circle cx="470" cy="345" r="15"/><text x="470" y="350">5</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-holland" aria-label="Новая Голландия">
+                <circle cx="240" cy="352" r="15"/><text x="240" y="357">6</text></a>
+              <a href="#" class="map-pin" data-bs-toggle="modal" data-bs-target="#m-mariinsky" aria-label="Мариинский театр">
+                <circle cx="225" cy="440" r="15"/><text x="225" y="445">7</text></a>
+            </svg>
+            <div class="card-footer bg-transparent d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <span class="small text-body-secondary"><span class="legend-line legend-line--bridge"></span> разводные мосты <span class="legend-line legend-line--street ms-3"></span> Невский проспект</span>
+              <span class="small text-body-secondary">Схема не в масштабе</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Советы ========== -->
+  <section id="tips" class="section section--tint" aria-labelledby="tipsTitle">
+    <div class="container">
+      <h2 id="tipsTitle" class="section__title">Полезная информация</h2>
+      <p class="section__lead">Коротко о том, что пригодится в первый день.</p>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="accordion tips-acc" id="tipsAcc">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#t1" aria-expanded="true" aria-controls="t1">
+                  <i class="bi bi-train-front me-2" aria-hidden="true"></i> Как добраться
+                </button>
+              </h3>
+              <div id="t1" class="accordion-collapse collapse show" data-bs-parent="#tipsAcc">
+                <div class="accordion-body">
+                  Из Москвы быстрее всего на «Сапсане» до Московского вокзала: около четырёх часов, вокзал стоит прямо на Невском проспекте. Из аэропорта Пулково до метро «Московская» ходят автобус 39 и маршрутка 39Э, дорога занимает 20–30 минут.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t2" aria-expanded="false" aria-controls="t2">
+                  <i class="bi bi-house-door me-2" aria-hidden="true"></i> Где остановиться
+                </button>
+              </h3>
+              <div id="t2" class="accordion-collapse collapse" data-bs-parent="#tipsAcc">
+                <div class="accordion-body">
+                  Ищите жильё внутри Садового кольца: между Невой, Фонтанкой и Садовой улицей до всех мест из маршрута можно дойти пешком. Если вы приехали в сезон мостов, не селитесь на Васильевском или Петроградской стороне, иначе ночью не попадёте домой.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t3" aria-expanded="false" aria-controls="t3">
+                  <i class="bi bi-credit-card me-2" aria-hidden="true"></i> Транспорт и оплата
+                </button>
+              </h3>
+              <div id="t3" class="accordion-collapse collapse" data-bs-parent="#tipsAcc">
+                <div class="accordion-body">
+                  В метро и наземном транспорте можно платить банковской картой или телефоном прямо у турникета. Метро работает примерно с 5:45 до 0:45, станции глубокие: спуск на эскалаторе занимает до трёх минут.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item" id="bridges">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t4" aria-expanded="false" aria-controls="t4">
+                  <i class="bi bi-moon-stars me-2" aria-hidden="true"></i> График развода мостов
+                </button>
+              </h3>
+              <div id="t4" class="accordion-collapse collapse" data-bs-parent="#tipsAcc">
+                <div class="accordion-body">
+                  <p>Мосты разводят с апреля по ноябрь. Время ориентировочное, точный график публикует «Мостотрест».</p>
+                  <div class="table-responsive">
+                    <table class="table table-sm table-striped align-middle mb-0 bridges">
+                      <thead><tr><th scope="col">Мост</th><th scope="col">Развод</th><th scope="col">Свод</th></tr></thead>
+                      <tbody>
+                        <tr><td>Дворцовый</td><td>01:10 и 03:10</td><td>02:50 и 04:55</td></tr>
+                        <tr><td>Троицкий</td><td>01:20</td><td>04:50</td></tr>
+                        <tr><td>Благовещенский</td><td>01:25 и 03:10</td><td>02:45 и 05:00</td></tr>
+                        <tr><td>Литейный</td><td>01:40</td><td>04:45</td></tr>
+                        <tr><td>Биржевой</td><td>02:00</td><td>04:55</td></tr>
+                        <tr><td>Большеохтинский</td><td>02:00</td><td>05:00</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="row row-cols-2 g-3 mb-4">
+            <div class="col"><div class="card tip h-100"><div class="card-body"><i class="bi bi-umbrella tip__icon" aria-hidden="true"></i><h3 class="tip__title">Зонт с собой</h3><p class="tip__text">Дождь бывает почти каждый второй день, даже летом.</p></div></div></div>
+            <div class="col"><div class="card tip h-100"><div class="card-body"><i class="bi bi-ticket-perforated tip__icon" aria-hidden="true"></i><h3 class="tip__title">Билеты онлайн</h3><p class="tip__text">В Эрмитаж по электронному билету можно пройти без кассы.</p></div></div></div>
+            <div class="col"><div class="card tip h-100"><div class="card-body"><i class="bi bi-moon tip__icon" aria-hidden="true"></i><h3 class="tip__title">Ночные мосты</h3><p class="tip__text">Планируйте дорогу домой до 01:00 или после 05:00.</p></div></div></div>
+            <div class="col"><div class="card tip h-100"><div class="card-body"><i class="bi bi-cup-straw tip__icon" aria-hidden="true"></i><h3 class="tip__title">Пышки</h3><p class="tip__text">Попробуйте их с кофе на Большой Конюшенной.</p></div></div></div>
+          </div>
+
+          <div class="card subscribe">
+            <div class="card-body p-4">
+              <h3 class="subscribe__title"><i class="bi bi-envelope-paper me-2" aria-hidden="true"></i>Маршруты на почту</h3>
+              <p class="text-body-secondary">Раз в месяц присылаем новый маршрут по городу и сезонные события.</p>
+              <form id="subscribeForm" class="needs-validation" novalidate>
+                <label class="visually-hidden" for="subEmail">Электронная почта</label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text"><i class="bi bi-at" aria-hidden="true"></i></span>
+                  <input type="email" class="form-control" id="subEmail" placeholder="you@example.ru" required>
+                  <button class="btn btn-primary" type="submit">Подписаться</button>
+                  <div class="invalid-feedback">Введите адрес почты, например anna@mail.ru.</div>
+                </div>
+              </form>
+              <div id="subscribeOk" class="alert alert-success d-none mt-3 mb-0" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== Подвал ========== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <p class="footer-brand mb-2">Невский путеводитель</p>
+        <p class="footer-text">Учебный проект: путеводитель по Санкт-Петербургу на Bootstrap 5. Оценки, отзывы и погода демонстрационные.</p>
+        <div class="d-flex gap-2">
+          <a class="footer-social" href="#" aria-label="ВКонтакте"><i class="bi bi-chat-square-text" aria-hidden="true"></i></a>
+          <a class="footer-social" href="#" aria-label="Телеграм"><i class="bi bi-telegram" aria-hidden="true"></i></a>
+          <a class="footer-social" href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h2 class="footer-head">Разделы</h2>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#places">Места</a></li>
+          <li><a href="#route">Маршрут</a></li>
+          <li><a href="#map">Карта</a></li>
+          <li><a href="#tips">Советы</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h2 class="footer-head">Путешественнику</h2>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#bridges">Мосты</a></li>
+          <li><a href="#seasons">Сезоны</a></li>
+          <li><a href="#" data-bs-toggle="modal" data-bs-target="#rulesModal">Правила музеев</a></li>
+          <li><a href="#" data-bs-toggle="offcanvas" data-bs-target="#planner">План поездки</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h2 class="footer-head">Справочная</h2>
+        <ul class="list-unstyled footer-links">
+          <li><i class="bi bi-telephone me-2" aria-hidden="true"></i>Туристическая линия: 8 800 000-00-00</li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Инфоцентр: Садовая ул., 14/52</li>
+          <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Ежедневно с 10:00 до 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="year">2026</span> Невский путеводитель. Практическая работа № 8.</span>
+      <span>Фото: Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== Offcanvas: план поездки ========== -->
+<div class="offcanvas offcanvas-end planner" tabindex="-1" role="dialog" id="planner" aria-labelledby="plannerTitle">
+  <div class="offcanvas-header">
+    <h2 class="offcanvas-title" id="plannerTitle">План поездки</h2>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Закрыть"></button>
+  </div>
+  <div class="offcanvas-body">
+    <p class="text-body-secondary">Расскажите о поездке, и мы соберём маршрут под ваши даты и интересы.</p>
+    <form id="planForm" class="needs-validation vstack gap-3" novalidate>
+      <div class="form-floating">
+        <input type="text" class="form-control" id="planName" placeholder="Имя" required minlength="2">
+        <label for="planName">Ваше имя</label>
+        <div class="invalid-feedback">Напишите имя, хотя бы две буквы.</div>
+      </div>
+      <div class="row g-2">
+        <div class="col-6">
+          <div class="form-floating">
+            <input type="date" class="form-control" id="planFrom" required>
+            <label for="planFrom">Заезд</label>
+            <div class="invalid-feedback">Выберите дату.</div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="form-floating">
+            <input type="date" class="form-control" id="planTo" required>
+            <label for="planTo">Отъезд</label>
+            <div class="invalid-feedback" id="planToMsg">Выберите дату.</div>
+          </div>
+        </div>
+      </div>
+      <div class="form-floating">
+        <select class="form-select" id="planPeople" required>
+          <option value="" selected>Не выбрано</option>
+          <option value="1">Один</option>
+          <option value="2">Вдвоём</option>
+          <option value="family">Семья с детьми</option>
+          <option value="group">Компания 4+</option>
+        </select>
+        <label for="planPeople">Кто едет</label>
+        <div class="invalid-feedback">Выберите вариант из списка.</div>
+      </div>
+      <fieldset>
+        <legend class="form-label fs-6">Что интересно</legend>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="intMuseums" checked><label class="form-check-label" for="intMuseums">Музеи и выставки</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="intArch"><label class="form-check-label" for="intArch">Архитектура и прогулки</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="intTheatre"><label class="form-check-label" for="intTheatre">Театры</label></div>
+        <div class="form-check"><input class="form-check-input" type="checkbox" id="intNight"><label class="form-check-label" for="intNight">Развод мостов</label></div>
+      </fieldset>
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="planPeterhof">
+        <label class="form-check-label" for="planPeterhof">Добавить поездку в Петергоф</label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-lg">Собрать маршрут</button>
+    </form>
+    <div id="planOk" class="alert alert-success d-none mt-3" role="status"></div>
+  </div>
+</div>
+
+<!-- ========== Модальные окна мест ========== -->
+<div class="modal fade" id="m-hermitage" tabindex="-1" role="dialog" aria-labelledby="m-hermitage-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/palace-square.jpg" class="place-modal__img" alt="Арка Главного штаба и Дворцовая площадь вечером">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-hermitage-t">Государственный Эрмитаж</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Один из крупнейших художественных музеев мира. Основная экспозиция занимает Зимний дворец, Малый, Большой и Новый Эрмитаж, а в здании Главного штаба напротив показывают импрессионистов и искусство XX века.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Вт, чт, сб, вс 10:30–18:00; ср, пт до 21:00; пн выходной</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Дворцовая площадь, 2, метро «Адмиралтейская»</li>
+          <li class="list-group-item"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Минимум 3 часа</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#route" class="btn btn-outline-primary" data-bs-dismiss="modal">Есть в маршруте</a>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-isaac" tabindex="-1" role="dialog" aria-labelledby="m-isaac-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/isaac-night.jpg" class="place-modal__img" alt="Подсвеченный купол Исаакиевского собора ночью">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-isaac-t">Исаакиевский собор</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Собор строили сорок лет, с 1818 по 1858 год, по проекту Огюста Монферрана. Купол покрыт сусальным золотом, а колонны портиков вытесаны из цельных гранитных монолитов.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Музей ежедневно 10:30–18:00, колоннада до 22:30 летом</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Исаакиевская площадь, 4</li>
+          <li class="list-group-item"><i class="bi bi-hourglass-split" aria-hidden="true"></i> 1 час вместе с колоннадой</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#route" class="btn btn-outline-primary" data-bs-dismiss="modal">Есть в маршруте</a>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-fortress" tabindex="-1" role="dialog" aria-labelledby="m-fortress-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/fortress.jpg" class="place-modal__img" alt="Петропавловская крепость на закате">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-fortress-t">Петропавловская крепость</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Крепость заложили 27 мая 1703 года, этот день считается днём рождения города. В Петропавловском соборе похоронены российские императоры от Петра I до Николая II. Шпиль собора высотой 122,5 метра долго был самой высокой точкой Петербурга.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Территория 9:00–21:00, вход свободный</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Заячий остров, метро «Горьковская»</li>
+          <li class="list-group-item"><i class="bi bi-bell" aria-hidden="true"></i> Полуденный выстрел пушки каждый день в 12:00</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#route" class="btn btn-outline-primary" data-bs-dismiss="modal">Есть в маршруте</a>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-savior" tabindex="-1" role="dialog" aria-labelledby="m-savior-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/griboedov.jpg" class="place-modal__img" alt="Канал Грибоедова и купола Спаса на Крови вдали">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-savior-t">Спас на Крови</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Храм Воскресения Христова построен на месте, где в 1881 году был смертельно ранен Александр II. Стены и своды внутри полностью покрыты мозаикой по эскизам Васнецова, Нестерова и других художников.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Ежедневно 10:30–18:00, кроме среды</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Набережная канала Грибоедова, 2Б</li>
+          <li class="list-group-item"><i class="bi bi-hourglass-split" aria-hidden="true"></i> 40 минут</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#route" class="btn btn-outline-primary" data-bs-dismiss="modal">Есть в маршруте</a>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-kazan" tabindex="-1" role="dialog" aria-labelledby="m-kazan-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/kazan.jpg" class="place-modal__img" alt="Колоннада Казанского собора">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-kazan-t">Казанский собор</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Собор построен Андреем Воронихиным в 1801–1811 годах. После Отечественной войны 1812 года сюда передали трофейные знамёна, а перед собором поставили памятники Кутузову и Барклаю-де-Толли.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Ежедневно 7:00–20:00</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Казанская площадь, 2, метро «Невский проспект»</li>
+          <li class="list-group-item"><i class="bi bi-cash-coin" aria-hidden="true"></i> Вход свободный</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <a href="#route" class="btn btn-outline-primary" data-bs-dismiss="modal">Есть в маршруте</a>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-peterhof" tabindex="-1" role="dialog" aria-labelledby="m-peterhof-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/hero-peterhof.jpg" class="place-modal__img" alt="Большой каскад Петергофа">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-peterhof-t">Петергоф</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Дворцово-парковый ансамбль на южном берегу Финского залива. Фонтаны работают без насосов: вода самотёком приходит с Ропшинских высот. Сезон фонтанов длится с конца апреля до середины октября.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Нижний парк 9:00–20:00</li>
+          <li class="list-group-item"><i class="bi bi-water" aria-hidden="true"></i> «Метеор» от Дворцовой набережной, 30–40 минут</li>
+          <li class="list-group-item"><i class="bi bi-hourglass-split" aria-hidden="true"></i> На весь день</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-holland" tabindex="-1" role="dialog" aria-labelledby="m-holland-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/new-holland.jpg" class="place-modal__img" alt="Арка Новой Голландии">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-holland-t">Новая Голландия</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Рукотворный остров XVIII века, где сушили и хранили корабельный лес. Над каналом стоит арка Валлен-Деламота, одна из самых узнаваемых построек раннего классицизма в городе.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Ежедневно 9:00–22:00</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Набережная Адмиралтейского канала, 2</li>
+          <li class="list-group-item"><i class="bi bi-cash-coin" aria-hidden="true"></i> Вход свободный</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="m-mariinsky" tabindex="-1" role="dialog" aria-labelledby="m-mariinsky-t" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content place-modal">
+      <img src="images/mariinsky.jpg" class="place-modal__img" alt="Зрительный зал Мариинского театра">
+      <div class="modal-header">
+        <h2 class="modal-title" id="m-mariinsky-t">Мариинский театр</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <p>Здесь прошли премьеры «Спящей красавицы» и «Щелкунчика» Чайковского. Сейчас у театра три сцены: историческое здание, Мариинский-2 через Крюков канал и Концертный зал.</p>
+        <ul class="list-group list-group-flush place-facts">
+          <li class="list-group-item"><i class="bi bi-clock" aria-hidden="true"></i> Спектакли обычно в 19:00, по выходным и в 12:00</li>
+          <li class="list-group-item"><i class="bi bi-geo-alt" aria-hidden="true"></i> Театральная площадь, 1</li>
+          <li class="list-group-item"><i class="bi bi-ticket-perforated" aria-hidden="true"></i> Билеты продаются за 2–3 месяца</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Закрыть</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Правила посещения музеев -->
+<div class="modal fade" id="rulesModal" tabindex="-1" role="dialog" aria-labelledby="rulesTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="rulesTitle">Правила посещения музеев</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body">
+        <ol class="mb-0 vstack gap-2">
+          <li>Верхнюю одежду и большие сумки сдают в гардероб.</li>
+          <li>Фотографировать можно без вспышки и штатива.</li>
+          <li>В храмах женщинам желательно покрыть голову, мужчинам снять головной убор.</li>
+          <li>Студенты и школьники могут получить льготный билет при предъявлении документа.</li>
+          <li>Касса закрывается за час до окончания работы музея.</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
